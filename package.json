@@ -20,7 +20,8 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "^5",
-    "@types/bcryptjs": "^2.4.6"
+    "@types/bcryptjs": "^2.4.6",
+    "@netlify/plugin-nextjs": "^5.13.0"
   },
   "engines": {
     "node": "22.x"
